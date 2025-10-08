@@ -188,13 +188,6 @@ $img3x = implode(",", $img3x);
     });
     // CODE FOR TEXTAREA FIELD END
 </script>
-<script
-  data-api-key="s8xmtu4bl4x20x44zs8phbdc"
-  data-schedulerid="sched_q1r9w3yykudvgo38lvh9re7u"
-  defer
-  id="se-widget-embed"
-  src=https://embed.scheduler.servicetitan.com/scheduler-v1.js
-></script>
 
 <?php wp_footer(); ?>
 </body>

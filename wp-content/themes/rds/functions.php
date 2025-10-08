@@ -2330,12 +2330,12 @@ function output_customizer_css_on_theme_update() {
     }
 }
 
-// function mytheme_customize_register($wp_customize) {
-//     if (get_option('rds_theme_version') === '4.0') {
-//         //$wp_customize->remove_section('custom_css');
-//     }
-// }
-// add_action('customize_register', 'mytheme_customize_register');
+function mytheme_customize_register($wp_customize) {
+    if (get_option('rds_theme_version') === '4.0') {
+        $wp_customize->remove_section('custom_css');
+    }
+}
+add_action('customize_register', 'mytheme_customize_register');
 
 function mytheme_remove_custom_css() {
     if (get_option('rds_theme_version') === '4.0') {
